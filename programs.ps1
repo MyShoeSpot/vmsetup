@@ -119,3 +119,6 @@ if (-not (Test-Path $ShortcutPath) -and (Test-Path $ChromePath)) {
 # ---------------------------------
 Remove-Item $WorkDir -Recurse -Force -ErrorAction SilentlyContinue
 Write-Host "`n✅ All applications installed successfully!" -ForegroundC
+
+
+https://cloudfiles.egnyte.com/fl/HCPF4W8yv8Jr
